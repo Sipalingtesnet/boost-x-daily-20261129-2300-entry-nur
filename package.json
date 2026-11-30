@@ -1,0 +1,8 @@
+{
+  "name": "boost-x-daily-20261129-2300-entry-nur",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "make.fun program/v1 entry: copies POSTS.json to the output directory.",
+  "license": "MIT"
+}
